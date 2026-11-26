@@ -1,0 +1,28 @@
+# Compiled programs and generated disassembly (rebuild with `make`)
+build/
+doom
+doom_stripped
+doom_ac
+hax
+hax_test
+ac_test
+*.o
+*.dSYM/
+*.asm
+
+# Detector logs and lldb history
+anticheat_log.csv
+.lldb_history
+
+# Local tool and editor settings
+.claude/
+.vscode/
+.idea/
+.obsidian/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
